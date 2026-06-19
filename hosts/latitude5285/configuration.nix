@@ -84,6 +84,15 @@
     usbutils
   ];
 
+  # Steam
+  programs.steam = {
+    enable = true;
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = false;
+    gamescopeSession.enable = true;
+  };
+  hardware.graphics.enable32Bit = true;   # required for Steam + 32-bit games
+
   # Fish shell system-wide init
   programs.fish.enable = true;
 
