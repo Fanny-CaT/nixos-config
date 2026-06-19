@@ -3,6 +3,7 @@
 {
   imports = [
     ./hardware-configuration.nix  # generated during install: nixos-generate-config --root /mnt
+    ./performance.nix
   ];
 
   # Boot
@@ -62,7 +63,6 @@
   # Power management
   services.thermald.enable = true;
   powerManagement.enable = true;
-  services.auto-cpufreq.enable = true;
 
   # Firmware / wireless (Intel 8265)
   hardware.enableRedistributableFirmware = true;
